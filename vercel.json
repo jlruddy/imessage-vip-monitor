@@ -1,0 +1,31 @@
+{
+  "buildCommand": "npm install",
+  "devCommand": "vercel dev",
+  "installCommand": "npm install",
+  "framework": null,
+  "outputDirectory": ".vercel",
+  "env": [
+    {
+      "key": "ANTHROPIC_API_KEY",
+      "value": "",
+      "description": "Claude API key for iMessage polling"
+    },
+    {
+      "key": "SLACK_WEBHOOK_URL",
+      "value": "",
+      "description": "Incoming webhook URL for #vipmessages channel"
+    },
+    {
+      "key": "SLACK_USER_ID",
+      "value": "",
+      "description": "Your Slack user ID (optional, for fallback DM alerts)"
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/poll-messages",
+      "schedule": "*/15 * * * *",
+      "description": "Poll unread iMessages every 15 minutes and notify VIP matches"
+    }
+  ]
+}

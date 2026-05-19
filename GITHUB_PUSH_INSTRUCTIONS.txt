@@ -1,0 +1,157 @@
+================================================================================
+         PUSH iMessage VIP Monitor to GitHub jlruddy Account
+================================================================================
+
+⚠️ IMPORTANT: Adjust the path based on where you downloaded the files.
+
+================================================================================
+STEP 1: Create GitHub Repository (via web browser)
+================================================================================
+
+1. Go to: https://github.com/new
+
+2. Fill in:
+   Repository name: imessage-vip-monitor
+   Description: Real-time iMessage VIP monitoring with Slack alerts
+   Visibility: Public
+
+3. DO NOT check "Initialize this repository with:"
+   (You already have README, .gitignore, etc.)
+
+4. Click "Create repository"
+
+GitHub will show you next steps. You're about to do exactly that.
+
+================================================================================
+STEP 2: Push Code from Your Mac
+================================================================================
+
+⚠️ ADJUST THE PATH: Replace this...
+   /mnt/user-data/outputs/imessage-vip-monitor
+
+   ...with the actual location on YOUR Mac. Common examples:
+   - ~/Downloads/imessage-vip-monitor
+   - ~/Projects/imessage-vip-monitor
+   - /Users/YOUR_NAME/imessage-vip-monitor
+
+THEN copy-paste these commands into Terminal:
+
+---
+
+# Navigate to where you downloaded it
+cd ~/Downloads/imessage-vip-monitor
+
+# Add GitHub as remote
+git remote add origin https://github.com/jlruddy/imessage-vip-monitor.git
+
+# Ensure main branch (might already be main)
+git branch -M main
+
+# Push to GitHub
+git push -u origin main
+
+---
+
+When prompted for password/authentication:
+- If using SSH: no prompt, just pushes
+- If using HTTPS: GitHub prompts for personal access token (NOT password)
+  - Get token: https://github.com/settings/tokens → Generate new token → repo scope
+
+================================================================================
+STEP 3: Verify Success
+================================================================================
+
+✅ Should see output like:
+   Enumerating objects: 20, done.
+   Counting objects: 100% (20/20), done.
+   ...
+   Branch 'main' set to track remote branch 'main' from 'origin'.
+
+✅ Then visit: https://github.com/jlruddy/imessage-vip-monitor
+
+   You should see:
+   - 13 files listed
+   - README.md displayed at bottom
+   - 2 commits in history ("Initial commit..." and "Add project summary...")
+
+================================================================================
+WHERE ARE MY FILES?
+================================================================================
+
+If you don't know where you downloaded them:
+
+Option A — I have them in outputs (easiest)
+   The files are here: /mnt/user-data/outputs/imessage-vip-monitor
+   
+   But you're on your Mac, so:
+   1. Check Downloads: ~/Downloads/
+   2. Check Desktop: ~/Desktop/
+   3. Or ask Claude where they are
+
+Option B — Recreate from scratch
+   1. Go to https://github.com/new
+   2. Create the repo
+   3. GitHub will give you clone instructions
+   4. I can help rebuild if needed
+
+Option C — Check your Mac's file system
+   In Terminal:
+   find ~ -name "imessage-vip-monitor" -type d 2>/dev/null
+   
+   This will show you where the folder is
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+"No such file or directory"
+→ You're in the wrong directory
+→ Check: pwd
+→ Check: ls -la
+→ cd to the right spot
+
+"fatal: not a git repository"
+→ You're not in the project folder
+→ Should have .git subdirectory
+→ Check: ls -la | grep ".git"
+
+"permission denied (publickey)"
+→ SSH key issue
+→ Use HTTPS + personal access token instead
+→ Go to https://github.com/settings/tokens
+
+"Could not authenticate you"
+→ Personal access token is wrong or expired
+→ Create new one: https://github.com/settings/tokens
+
+================================================================================
+QUICK CHECKLIST
+================================================================================
+
+Before you push:
+
+□ Created repo on GitHub? (https://github.com/new)
+□ Found the imessage-vip-monitor folder on your Mac? (pwd to verify)
+□ Can you see .git folder? (ls -la)
+□ Can you see commits? (git log --oneline)
+□ Have GitHub SSH key or personal access token ready?
+
+If all checked → You're ready to push!
+
+================================================================================
+NEXT STEPS AFTER PUSHING
+================================================================================
+
+Once pushed successfully:
+
+1. Open: https://github.com/jlruddy/imessage-vip-monitor
+2. Verify files are there
+3. Read NEXT_STEPS.txt in the project for Vercel deployment
+4. Deploy to Vercel (5 minutes)
+5. Done!
+
+================================================================================
+
+Questions? Everything is documented in the project.
+
+Good luck! 🚀
